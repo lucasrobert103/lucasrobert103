@@ -1,135 +1,93 @@
-<h1 align="center">🛸 Olá, bem-vindo(a)! </h1>
-
-<h1>
-  <img src="https://emojis.slackmojis.com/emojis/images/1570211625/6611/wave-animated.gif?1570211625" width="30"/> 
-  Sou o Lucas Robert
-</h1>
-
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
-
-<br>
-
-<div> 
-  <a href="https://www.instagram.com/lucas_almeida103" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/lucasroberty" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a> 
-</div>
-
----
-
-## 🌟 Sobre mim
-🎯 Atualmente sou **Analista de Engenharia de TI Pleno no Itaú Unibanco**  
-💻 Especialista em desenvolvimento **Frontend** com **Angular, RxJS, NgRx e Micro Frontends**  
-☁️ Experiência sólida em **Cloud (AWS), CI/CD (Jenkins, OpenShift) e Observabilidade**  
-📊 Atuação em **sistemas críticos de alta disponibilidade** no setor financeiro  
-🔎 Conhecimento em **boas práticas de arquitetura de software, testes (Jest/Jasmine/Karma) e clean code**  
-📚 Formação multidisciplinar com **Matemática, Arquitetura de Software e MBAs em Gestão & Big Data**  
-✨ Perfil colaborativo, comunicativo e apaixonado por aprendizado contínuo  
-
----
-
-## 🧑‍💼 Experiências
-- **Itaú Unibanco** – Analista de Engenharia de TI Pleno (2022 – Atual)  
-  - Desenvolvimento de aplicações **SPA em Angular** para ambientes críticos  
-  - Implementação de **Micro Frontends** e pipelines de **CI/CD em OpenShift/Jenkins**  
-  - Adoção de práticas de **observabilidade (logs, métricas, tracing)** em sistemas financeiros  
-  - Integração com **AWS (Lambda, S3, CloudFront, DynamoDB)**  
-
-- **Educação (2017 – 2020)** – Atuação como **professor de Matemática/Física** no Ensino Médio  
-  - Desenvolvimento de materiais didáticos  
-  - Foco em **didática, comunicação e liderança em sala de aula**  
-
----
-
-## 🎓 Formação Acadêmica
 <div align="center">
 
-| Curso | Instituição | Período |
-|-------|-------------|----------|
-| 📐 MBA Arquitetura de Software | **Anhanguera Educacional** | abr/2023 – fev/2025 |
-| 📊 MBA em Análise de Dados com BI & Big Data | **Cruzeiro do Sul** | mai/2021 – out/2022 |
-| 🧑‍💼 MBA em Gestão Estratégica de Projetos e Metodologias Ágeis ⭐ | **Uniamérica** | jun/2022 – jun/2023 |
-| 🤝 MBA em Gestão Estratégica de Pessoas, Liderança e Coaching ⭐ | **Uniamérica** | jun/2022 – jun/2023 |
-| 📚 Licenciatura em Matemática | **UNINOVE** | 2017 – 2020 |
+<img src="banner.svg" alt="Lucas Robert — Engenheiro Front-End Pleno e Founder da RetroNexa" width="100%"/>
 
 </div>
 
----
-
-## 📜 Certificações
 <div align="center">
 
-| Certificação | Provedor |
-|--------------|-----------|
-| ☁️ AWS Certified Cloud Practitioner | AWS |
-| 💻 AWS Certified Developer – Associate | AWS |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-lucasroberty-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasroberty)
+[![Instagram](https://img.shields.io/badge/Instagram-lucas__robert__103-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/lucas_robert_103)
+[![RetroNexa](https://img.shields.io/badge/RetroNexa-retronexa.com.br-6C3CE9?style=for-the-badge)](https://retronexa.com.br)
 
 </div>
 
----
+<img src="divider.svg" alt="" width="100%"/>
+
+## Sobre mim
+
+Engenheiro de software **pleno** com foco em **front-end** e atuação em sistemas críticos do setor financeiro. Trabalho com **Angular, TypeScript, RxJS e NgRx**, micro frontends, acessibilidade e testes automatizados, e venho expandindo para **BFFs e back-end** rumo a um perfil fullstack e de liderança técnica.
+
+Sou founder da **[RetroNexa](https://retronexa.com.br)**, plataforma brasileira para times ágeis com retrospectivas guiadas, projetos, OKRs, daily, notas colaborativas, fluxogramas com IA e a **Academia RetroNexa**, com milhares de cursos gratuitos e certificado verificável.
+
+Formação em **Matemática** e quatro pós-graduações: Arquitetura de Software, Big Data, Gestão de Pessoas e Metodologias Ágeis. Uso IA no dia a dia de desenvolvimento — Copilot, Claude e ferramentas internas — sem abrir mão de revisão, testes e responsabilidade pelo que entra em produção.
+
+<img src="divider.svg" alt="" width="100%"/>
+
+## Projeto em destaque: RetroNexa
+
+Plataforma brasileira para times ágeis que construí do zero e mantenho em produção: retrospectivas guiadas, projetos, OKRs, daily, notas colaborativas, fluxogramas com IA, bate-papo e videochamadas — além da **Academia RetroNexa**, com milhares de cursos gratuitos e certificado verificável, e do portal de carreiras.
+
+**Site:** [retronexa.com.br](https://retronexa.com.br) · [Academia](https://retronexa.com.br/curso) · [Carreiras](https://retronexa.com.br/carreiras)
+
+<img src="divider.svg" alt="" width="100%"/>
+
+## Stack principal
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
+![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?style=for-the-badge&logo=ngrx&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Cypress](https://img.shields.io/badge/Cypress-69D3A7?style=for-the-badge&logo=cypress&logoColor=black)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+
+<img src="divider.svg" alt="" width="100%"/>
+
+## Experiência
+
+**Itaú Unibanco — Engenheiro Front-End Pleno**
+Sistemas de crédito em canais assistidos e empréstimo consignado: Angular, TypeScript, NgRx e WebView, liderança técnica de squad, refinamento, arquitetura, incidentes e deploys.
+
+**RetroNexa — Founder & Software Engineer**
+Produto construído do zero: plataforma para times ágeis e Academia com cursos gratuitos e certificado verificável, em produção em [retronexa.com.br](https://retronexa.com.br).
+
+**Santander Brasil — Front-End Júnior**
+Canais PJ, plataforma de antecipação de recebíveis com Angular e TypeScript.
+
+<img src="divider.svg" alt="" width="100%"/>
+
+## Certificações e MBAs
+
+### Certificações AWS
+
+- AWS Certified Cloud Practitioner
+- AWS Certified Developer – Associate
+- AWS Certified Solutions Architect – Associate
+
+### MBAs
+
+- MBA em Arquitetura de Software — Anhanguera Educacional
+- MBA em Análise de Dados com BI & Big Data — Cruzeiro do Sul
+- MBA em Gestão Estratégica de Projetos e Metodologias Ágeis — Uniamérica
+- MBA em Gestão Estratégica de Pessoas, Liderança e Coaching — Uniamérica
+
+<img src="divider.svg" alt="" width="100%"/>
+
+## Formação
+
+- Licenciatura em Matemática — UNINOVE
+- Bootcamp de Desenvolvimento Java Full Stack — Generation Brasil
+
+<img src="divider.svg" alt="" width="100%"/>
 
 <div align="center">
-  <a href="https://github.com/lucasrobert103">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lucasrobert103&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasrobert103&layout=compact&langs_count=7&theme=dark"/>
-  </a>
+
+**Osasco/SP · Brasil**
+
 </div>
-
----
-
-## ⚡️ Linguagens e Ferramentas
-<div>
-  <img src="https://i.imgur.com/UovuoGG.png" alt="angular" width="40" height="40"/> 
-  <img src="https://i.imgur.com/aSHZnoG.png" alt="bootstrap" width="30" height="35"/>
-  <img src="https://i.imgur.com/TLY19Q3.png" alt="css3" width="32" height="36"/>
-  <img src="https://i.imgur.com/O02pplX.png" alt="javascript" width="32" height="37"/>
-  <img src="https://i.imgur.com/HHwqtbv.png" alt="html" width="32" height="37"/> 
-  <img src="https://i.imgur.com/nWOk023.png" alt="figma" width="38" height="38"/>
-  <img src="https://i.imgur.com/g6Wg8Ey.png" alt="java" width="40" height="40"/> 
-  <img src="https://i.imgur.com/emPAeK4.png" alt="spring" width="40" height="40"/> 
-  <img src="https://i.imgur.com/LgigRLh.png" alt="node" width="40" height="40"/> 
-  <img src="https://i.imgur.com/co3aDyw.png" alt="junit" width="30" height="30"/>                     
-  <img src="https://i.imgur.com/ZNjQkom.png" alt="mysql" width="40" height="40"/> 
-  <img src="https://i.imgur.com/WVuA8RH.png" alt="postman" width="35" height="35"/> 
-  <img src="https://i.imgur.com/5pIevzW.png" alt="git" width="35" height="35"/> 
-  <img src="https://i.imgur.com/t1oS4Pz.png" alt="typescript" width="35" height="35"/> 
-  <img src="https://i.imgur.com/aQ5tyLv.png" alt="heroku" width="35" height="35"/> 
-  <img src="https://i.imgur.com/YxyiXo4.png" alt="react" width="35" height="35"/>  
-  <img src="https://i.imgur.com/IhS1TUg.png" alt="aws" width="50" height="50"/> 
-</div>
-
----
-
-## 📈 Atividade no GitHub
-[![Lucas's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=lucasrobert103&bg_color=0d1117&color=00ffb3&line=00ffb3&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
----
-
-## 🏆 Troféus
-[![trophy](https://github-profile-trophy.vercel.app/?username=lucasrobert103&theme=onedark&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
----
-
-## 🔥 Streaks
-![GitHub Streak](https://streak-stats.demolab.com?user=lucasrobert103&theme=dark&hide_border=true&date_format=j%20M%5B%20Y%5D)
-
----
-
-## 🐍 Snake Game
-![Snake animation](https://raw.githubusercontent.com/Sutil/Sutil/2b2fad3bf54522bb30c8c170591fc68ff51b69e6/github-contribution-grid-snake2.svg)
-
----
-
-## ✨ Curiosidades
-- 🚀 Apaixonado por **tecnologia, ciência e exploração espacial**  
-- 🎮 Gamer nas horas vagas
-- 📷 Fotografia como hobby 
-- 🐶 Pai de dois dogs incríveis: **Raul & Sara**  
-
-
-
-## 💋 Beijos
-![Divaaaaaaaaaaaaaaaaaaaaaaaaaaaa de mais](https://i.pinimg.com/originals/d4/df/09/d4df095031ed32f8ac8a6a98adf939cb.gif)
