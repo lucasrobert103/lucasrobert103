@@ -7,7 +7,6 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lucasroberty-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasroberty)
-[![Instagram](https://img.shields.io/badge/Instagram-lucas__robert__103-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/lucas_robert_103)
 [![RetroNexa](https://img.shields.io/badge/RetroNexa-retronexa.com.br-6C3CE9?style=for-the-badge)](https://retronexa.com.br)
 
 </div>
