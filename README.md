@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Lucas Robert — Engenheiro Front-End Pleno e Founder da RetroNexa" width="100%"/>
+<img src="banner.svg" alt="Lucas Robert — Engenheiro Front-End  e Founder da RetroNexa" width="100%"/>
 
 </div>
 
@@ -18,11 +18,11 @@
 
 ## Sobre mim
 
-Engenheiro de software **pleno fullstack**, com atuação em sistemas críticos do setor financeiro. Trabalho com **Angular, TypeScript, RxJS e NgRx** no front-end, **Java, Spring Boot, Node.js e Go** no back-end e BFFs, além de micro frontends, acessibilidade e testes automatizados.
+Engenheiro de software **fullstack**, com atuação em sistemas do setor financeiro. Trabalho com **Angular, TypeScript, RxJS e NgRx** no front-end, **Java, Spring Boot, Node.js e Go** no back-end e BFFs, além de micro frontends, acessibilidade e testes automatizados.
 
-Sou founder da **[RetroNexa](https://retronexa.com.br)**, plataforma brasileira para times ágeis com retrospectivas guiadas, projetos, OKRs, daily, notas colaborativas, fluxogramas com IA e a **Academia RetroNexa**, com milhares de cursos gratuitos e certificado verificável.
+Sou founder da **RetroNexa**.
 
-Formação em **Matemática** e quatro pós-graduações: Arquitetura de Software, Big Data, Gestão de Pessoas e Metodologias Ágeis. Uso IA pesado no dia a dia de desenvolvimento — **Devin, Copilot, Claude, Stackspot** e outras ferramentas — sempre escrevendo prompts excelentes, economizando tokens e criando **skills e agentes** para automatizar o trabalho repetitivo, sem abrir mão de revisão, testes e responsabilidade pelo que entra em produção.
+Tenho quatro MBAs: Arquitetura de Software, Big Data, Gestão de Pessoas e Metodologias Ágeis. Uso IA no dia a dia de desenvolvimento — **Devin, Copilot, Claude, Stackspot** e outras ferramentas — sempre escrevendo prompts excelentes, economizando tokens e criando **skills e agentes** para automatizar o trabalho repetitivo, sem abrir mão de revisão, testes e responsabilidade pelo que entra em produção.
 
 <img src="divider.svg" alt="" width="100%"/>
 
@@ -54,8 +54,8 @@ Plataforma brasileira para times ágeis que construí do zero e mantenho em prod
 
 ## Experiência
 
-**Itaú Unibanco — Engenheiro de Software Pleno Fullstack**
-Sistemas críticos do setor financeiro com Angular, TypeScript, Java e Go, arquitetura, testes automatizados e observabilidade.
+**Itaú Unibanco — Engenheiro de Software Fullstack**
+Sistemas do setor financeiro com Angular, TypeScript, Java e Go, arquitetura, testes automatizados e observabilidade.
 
 **RetroNexa — Founder & Software Engineer**
 Produto construído do zero: plataforma para times ágeis e Academia com cursos gratuitos e certificado verificável, em produção em [retronexa.com.br](https://retronexa.com.br).
@@ -87,7 +87,7 @@ Aplicações financeiras com Angular e TypeScript.
 ## Formação
 
 - Licenciatura em Matemática — UNINOVE
-- Bootcamp de Desenvolvimento Java Full Stack — Generation Brasil
+- Bootcamp de Desenvolvimento Java Full Stack — 
 
 <img src="divider.svg" alt="" width="100%"/>
 
