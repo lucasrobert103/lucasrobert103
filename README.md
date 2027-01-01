@@ -84,11 +84,6 @@ Aplicações financeiras com Angular e TypeScript.
 
 <img src="divider.svg" alt="" width="100%"/>
 
-## Formação
-
-- Licenciatura em Matemática — UNINOVE
-- Bootcamp de Desenvolvimento Java Full Stack — 
-
 <img src="divider.svg" alt="" width="100%"/>
 
 <div align="center">
