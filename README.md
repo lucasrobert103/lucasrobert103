@@ -112,3 +112,7 @@ Aplicações financeiras com Angular e TypeScript.
 **São Paulo · Brasil**
 
 </div>
+
+## Cobrinha
+
+<img src="snake.svg" alt="Cobrinha animada" width="100%"/>
