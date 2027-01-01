@@ -115,4 +115,4 @@ Aplicações financeiras com Angular e TypeScript.
 
 ## Cobrinha
 
-<img src="snake-real-v2.svg" alt="Cobrinha comendo minhas contribuições no GitHub" width="100%"/>
+<img src="snake-real-v3.svg" alt="Cobrinha comendo minhas contribuições no GitHub" width="100%"/>
