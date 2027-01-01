@@ -115,4 +115,8 @@ Aplicações financeiras com Angular e TypeScript.
 
 ## Cobrinha
 
-<img src="snake.svg" alt="Cobrinha animada" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucasrobert103/lucasrobert103/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucasrobert103/lucasrobert103/output/github-contribution-grid-snake.svg"/>
+  <img alt="Cobrinha comendo minhas contribuições no GitHub" src="https://raw.githubusercontent.com/lucasrobert103/lucasrobert103/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
