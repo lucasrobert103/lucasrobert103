@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="3 certificações AWS, 4 MBAs, milhares de cursos gratuitos na RetroNexa">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00e5a0"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/>
+      <animate attributeName="x1" values="0;.5;0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g>
+      <rect x="20" y="20" width="360" height="130" rx="20" fill="#0d1117" stroke="url(#g)" stroke-width="2"/>
+      <text x="200" y="88" font-size="58" font-weight="800" fill="url(#g)">3<tspan font-size="30">x</tspan></text>
+      <text x="200" y="126" font-size="21" fill="#c9d1d9">Certificações AWS</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.6s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="420" y="20" width="360" height="130" rx="20" fill="#0d1117" stroke="url(#g)" stroke-width="2"/>
+      <text x="600" y="88" font-size="58" font-weight="800" fill="url(#g)">4</text>
+      <text x="600" y="126" font-size="21" fill="#c9d1d9">MBAs concluídos</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="820" y="20" width="360" height="130" rx="20" fill="#0d1117" stroke="url(#g)" stroke-width="2"/>
+      <text x="1000" y="88" font-size="44" font-weight="800" fill="url(#g)">RetroNexa</text>
+      <text x="1000" y="126" font-size="21" fill="#c9d1d9">cursos gratuitos + certificado</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3.6s" begin="2.4s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>

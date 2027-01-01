@@ -74,7 +74,7 @@
   <rect x="72" y="248" width="430" height="5" rx="2.5" fill="url(#accent)">
     <animate attributeName="width" values="120;430;430;120" keyTimes="0;.25;.8;1" dur="12s" repeatCount="indefinite"/>
   </rect>
-  <text x="72" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#8b949e">retronexa.com.br · Osasco/SP · Brasil</text>
+  <text x="72" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#8b949e">retronexa.com.br · São Paulo · Brasil</text>
 
   <path d="M0 318 Q150 292 300 318 T600 318 T900 318 T1200 318 V340 H0 Z" fill="#38bdf8" opacity=".14">
     <animate attributeName="d" values="M0 318 Q150 292 300 318 T600 318 T900 318 T1200 318 V340 H0 Z;M0 318 Q150 342 300 318 T600 318 T900 318 T1200 318 V340 H0 Z;M0 318 Q150 292 300 318 T600 318 T900 318 T1200 318 V340 H0 Z" dur="6s" repeatCount="indefinite"/>

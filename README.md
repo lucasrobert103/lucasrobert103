@@ -12,23 +12,25 @@
 
 </div>
 
+<img src="ticker.svg" alt="Angular, TypeScript, Go, Java, AWS e IA aplicada" width="100%"/>
+
 <img src="divider.svg" alt="" width="100%"/>
 
 ## Sobre mim
 
-Engenheiro de software **pleno** com foco em **front-end** e atuação em sistemas críticos do setor financeiro. Trabalho com **Angular, TypeScript, RxJS e NgRx**, micro frontends, acessibilidade e testes automatizados, e venho expandindo para **BFFs e back-end** rumo a um perfil fullstack e de liderança técnica.
+Engenheiro de software **pleno fullstack**, com atuação em sistemas críticos do setor financeiro. Trabalho com **Angular, TypeScript, RxJS e NgRx** no front-end, **Java, Spring Boot, Node.js e Go** no back-end e BFFs, além de micro frontends, acessibilidade e testes automatizados.
 
 Sou founder da **[RetroNexa](https://retronexa.com.br)**, plataforma brasileira para times ágeis com retrospectivas guiadas, projetos, OKRs, daily, notas colaborativas, fluxogramas com IA e a **Academia RetroNexa**, com milhares de cursos gratuitos e certificado verificável.
 
-Formação em **Matemática** e quatro pós-graduações: Arquitetura de Software, Big Data, Gestão de Pessoas e Metodologias Ágeis. Uso IA no dia a dia de desenvolvimento — Copilot, Claude e ferramentas internas — sem abrir mão de revisão, testes e responsabilidade pelo que entra em produção.
+Formação em **Matemática** e quatro pós-graduações: Arquitetura de Software, Big Data, Gestão de Pessoas e Metodologias Ágeis. Uso IA pesado no dia a dia de desenvolvimento — **Devin, Copilot, Claude, Stackspot** e outras ferramentas — sempre escrevendo prompts excelentes, economizando tokens e criando **skills e agentes** para automatizar o trabalho repetitivo, sem abrir mão de revisão, testes e responsabilidade pelo que entra em produção.
 
 <img src="divider.svg" alt="" width="100%"/>
 
 ## Projeto em destaque: RetroNexa
 
-Plataforma brasileira para times ágeis que construí do zero e mantenho em produção: retrospectivas guiadas, projetos, OKRs, daily, notas colaborativas, fluxogramas com IA, bate-papo e videochamadas — além da **Academia RetroNexa**, com milhares de cursos gratuitos e certificado verificável, e do portal de carreiras.
+Plataforma brasileira para times ágeis que construí do zero e mantenho em produção: retrospectivas guiadas, projetos, OKRs, daily, notas colaborativas, fluxogramas com IA, bate-papo e videochamadas — além da **Academia RetroNexa**, com milhares de cursos gratuitos e certificado verificável.
 
-**Site:** [retronexa.com.br](https://retronexa.com.br) · [Academia](https://retronexa.com.br/curso) · [Carreiras](https://retronexa.com.br/carreiras)
+**Site:** [retronexa.com.br](https://retronexa.com.br) · [Academia](https://retronexa.com.br/curso)
 
 <img src="divider.svg" alt="" width="100%"/>
 
@@ -42,6 +44,7 @@ Plataforma brasileira para times ágeis que construí do zero e mantenho em prod
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Cypress](https://img.shields.io/badge/Cypress-69D3A7?style=for-the-badge&logo=cypress&logoColor=black)
@@ -51,16 +54,18 @@ Plataforma brasileira para times ágeis que construí do zero e mantenho em prod
 
 ## Experiência
 
-**Itaú Unibanco — Engenheiro Front-End Pleno**
-Sistemas de crédito em canais assistidos e empréstimo consignado: Angular, TypeScript, NgRx e WebView, liderança técnica de squad, refinamento, arquitetura, incidentes e deploys.
+**Itaú Unibanco — Engenheiro de Software Pleno Fullstack**
+Sistemas críticos do setor financeiro com Angular, TypeScript, Java e Go, arquitetura, testes automatizados e observabilidade.
 
 **RetroNexa — Founder & Software Engineer**
 Produto construído do zero: plataforma para times ágeis e Academia com cursos gratuitos e certificado verificável, em produção em [retronexa.com.br](https://retronexa.com.br).
 
-**Santander Brasil — Front-End Júnior**
-Canais PJ, plataforma de antecipação de recebíveis com Angular e TypeScript.
+**Santander Brasil — Engenheiro Front-End**
+Aplicações financeiras com Angular e TypeScript.
 
 <img src="divider.svg" alt="" width="100%"/>
+
+<img src="cards.svg" alt="3 certificações AWS, 4 MBAs e RetroNexa" width="100%"/>
 
 ## Certificações e MBAs
 
@@ -88,6 +93,6 @@ Canais PJ, plataforma de antecipação de recebíveis com Angular e TypeScript.
 
 <div align="center">
 
-**Osasco/SP · Brasil**
+**São Paulo · Brasil**
 
 </div>
