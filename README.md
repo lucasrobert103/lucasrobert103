@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Lucas Robert — Engenheiro Front-End  e Founder da RetroNexa" width="100%"/>
+<img src="banner-v2.svg" alt="Lucas Robert — Engenheiro Front-End  e Founder da RetroNexa" width="100%"/>
 
 </div>
 
