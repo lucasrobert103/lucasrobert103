@@ -51,6 +51,28 @@ Plataforma brasileira para times ágeis que construí do zero e mantenho em prod
 
 <img src="divider.svg" alt="" width="100%"/>
 
+## Linguagens e ferramentas
+
+<div align="center">
+  <img src="https://i.imgur.com/UovuoGG.png" alt="Angular" width="40" height="40"/>
+  <img src="https://i.imgur.com/aSHZnoG.png" alt="Bootstrap" width="30" height="35"/>
+  <img src="https://i.imgur.com/TLY19Q3.png" alt="CSS3" width="32" height="36"/>
+  <img src="https://i.imgur.com/O02pplX.png" alt="JavaScript" width="32" height="37"/>
+  <img src="https://i.imgur.com/HHwqtbv.png" alt="HTML5" width="32" height="37"/>
+  <img src="https://i.imgur.com/nWOk023.png" alt="Figma" width="38" height="38"/>
+  <img src="https://i.imgur.com/g6Wg8Ey.png" alt="Java" width="40" height="40"/>
+  <img src="https://i.imgur.com/emPAeK4.png" alt="Spring" width="40" height="40"/>
+  <img src="https://i.imgur.com/LgigRLh.png" alt="Node.js" width="40" height="40"/>
+  <img src="https://i.imgur.com/co3aDyw.png" alt="JUnit" width="30" height="30"/>
+  <img src="https://i.imgur.com/ZNjQkom.png" alt="MySQL" width="40" height="40"/>
+  <img src="https://i.imgur.com/WVuA8RH.png" alt="Postman" width="35" height="35"/>
+  <img src="https://i.imgur.com/5pIevzW.png" alt="Git" width="35" height="35"/>
+  <img src="https://i.imgur.com/t1oS4Pz.png" alt="TypeScript" width="35" height="35"/>
+  <img src="https://i.imgur.com/aQ5tyLv.png" alt="Heroku" width="35" height="35"/>
+  <img src="https://i.imgur.com/YxyiXo4.png" alt="React" width="35" height="35"/>
+  <img src="https://i.imgur.com/IhS1TUg.png" alt="AWS" width="50" height="50"/>
+</div>
+
 ## Experiência
 
 **Itaú Unibanco — Engenheiro de Software Fullstack**
